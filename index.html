@@ -1975,7 +1975,11 @@
         <input type="hidden" name="nmt" id="nmt" value="Tamu Undangan - QRcode Checkin.png">
         <input type="hidden" name='nmttwo' id='nmttwo' value='<i class="fa fa-spinner fa-pulse fa-fw"></i> LOADING...'>
         <input type="hidden" name='nmtthree' id='nmtthree' value='<i class="fa fa-download"></i> DOWNLOAD QRCODE'>
-        <div style="z-index: 20000;position: fixed;width: 100%;height: 100%;top: 0;left: 0;transform: translateY(0);background-color:#181515!important" class="modalUndangan">
+        
+		
+		
+		<!--
+		<div style="z-index: 20000;position: fixed;width: 100%;height: 100%;top: 0;left: 0;transform: translateY(0);background-color:#181515!important" class="modalUndangan">
             <div style="z-index: 20001;position: fixed;width: 100%;height: 100%;top: 0;left: 0;" class="modalUndangan">
                 <div class="container my-0 themeWeb cpoint" style="height:100%;transition-duration: 600ms; transition-timing-function: cubic-bezier(0.445, 0.05, 0.55, 0.95);background: var(--color-d);background-color: var(--color-d)!important;background-image: linear-gradient(360deg, #FFFFFF00 57%, var(--color-e) 100%);" onclick="openInvitation();">
                     <div class="themeWebOne" style="height: 100%;opacity: 1"></div>
@@ -2013,6 +2017,89 @@
                 </div>
             </div>
         </div>
+		-->
+		
+<div style="z-index: 20000;position: fixed;width: 100%;height: 100%;top: 0;left: 0;transform: translateY(0);background-color:#181515!important" class="modalUndangan">
+  <div style="z-index: 20001;position: fixed;width: 100%;height: 100%;top: 0;left: 0;" class="modalUndangan">
+    <div class="container my-0 themeWeb cpoint"
+         style="height:100%;transition-duration:600ms;transition-timing-function:cubic-bezier(0.445,0.05,0.55,0.95);background:var(--color-d);background-color:var(--color-d)!important;background-image:linear-gradient(360deg,#FFFFFF00 57%,var(--color-e) 100%);"
+         onclick="openInvitation();">
+
+      <div class="themeWebOne" style="height:100%;opacity:1"></div>
+
+      <div class="themeWebOrnFive" style="z-index:1">
+        <div class="ornTopSeven"></div>
+        <div class="ornBottomSix"></div>
+      </div>
+
+      <!-- lapisan putih transparan + blur tipis agar foto tetap kontras -->
+      <div style="position:absolute;height:100%;width:100%;left:50%;padding:0 20px;transform:translate(-50%,0);
+                  background:#ffffff;opacity:.5;backdrop-filter:blur(2px);"></div>
+
+      <div class="borderStyle" style="padding:0 20px">
+        <div class="row justify-content-center align-items-center h-100">
+          <div class="d-flex align-items-center justify-content-center col-lg-12 col-md-12 text-center"
+               style="z-index:6;padding:16px 10px;max-width:350px;min-height:95%;">
+            <div class="w-100">
+
+              <!-- JUDUL -->
+              <h4 class="fontColor"
+                  style="font-size:16px;margin-bottom:6px;text-transform:uppercase;font-weight:400;letter-spacing:1px;">
+                UNDANGAN PERNIKAHAN
+              </h4>
+
+              <!-- NAMA PENGANTIN (diperkecil) -->
+              <h1 style="font-size:1.9em;line-height:1.15em;margin-bottom:14px;font-weight:400;"
+                  class="fontColor fontSecondaryTwo fontAdditionalOptional">
+                &nbsp;
+              </h1>
+
+              <!-- ===== FOTO DI BAWAH JUDUL, DIPERBESAR ===== -->
+              <div style="width:170px;height:210px;margin:0 auto 16px;border-radius:10px;
+                          overflow:hidden;border:3px solid #fff;
+                          box-shadow:0 8px 22px rgba(0,0,0,.20);">
+                <img src="assets/foto-couple.jpg"
+                     alt="Foto Mempelai"
+                     style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;">
+              </div>
+
+              <!-- KEPADA -->
+              <h3 style="font-size:14px;width:100%;line-height:1.3em;margin-bottom:14px;font-weight:300;">
+                Kepada Yth.<br>Bpk/Ibu/Saudara/i
+              </h3>
+
+              <!-- NAMA TAMU -->
+              <h3 style="font-size:22px;line-height:1.3em;padding:16px 10px;text-align:center!important;
+                         width:80%!important;margin:0 auto;background:#ffffff91;
+                         border:1px double #e3e3e3;border-radius:5px;
+                         box-shadow:rgb(206 206 204 / 15%) 0 0 25px 5px;">
+                <div style="width:100%;font-weight:500;text-align:center!important;font-size:19px;font-family:'Poppins';">
+                  <span id="nama_tamu_undangan"></span>
+                </div>
+                <small style="font-weight:300;font-family:'Poppins';font-size:14px;" class="d-block">di Tempat</small>
+              </h3>
+
+              <!-- TOMBOL -->
+              <div class="text-center" style="margin-top:14px;">
+                <button class="btn btn-outline btnColor btn-sm pulseOne d-block mx-auto"
+                        style="border:0;padding:10px 25px;box-shadow:none!important;font-size:15px!important;
+                               letter-spacing:1.2px;border:1px solid var(--color-d)!important;"
+                        onclick="openInvitation(); toggleFullScreen();">
+                  <i class="fa fa-envelope-open-o"></i> Buka Undangan
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+		
+		
+		
+		
         <div id='content'>
             <div id="snowflake"></div>
         </div>
